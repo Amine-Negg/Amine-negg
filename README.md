@@ -1,111 +1,167 @@
- 
-<div align="center">
 
-# 👨‍💻 Amine Negg
 
-### `42 Student | C Developer | Cybersecurity Enthusiast`
+\<div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+profile!;Learning+low-level+programming;Building+with+C+and+Linux;Exploring+Cybersecurity;Turning+ideas+into+projects." alt="Typing SVG" />
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=venom&height=230&color=0:09090f,50:101b35,100:00e5ff&text=AMINE%20NEGG&fontColor=ffffff&fontSize=55&fontAlignY=45&desc=BUILDING%20%E2%80%A2%20LEARNING%20%E2%80%A2%20EVOLVING&descSize=15&descAlignY=65&animation=fadeIn](https://capsule-render.vercel.app/api?type=venom\&height=230\&color=0:09090f,50:101b35,100:00e5ff\&text=AMINE%20NEGG\&fontColor=ffffff\&fontSize=55\&fontAlignY=45\&desc=BUILDING%20%E2%80%A2%20LEARNING%20%E2%80%A2%20EVOLVING\&descSize=15\&descAlignY=65\&animation=fadeIn)" />
 
-<br/>
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=900&color=00E5FF&center=true&vCenter=true&width=650&lines=1337+%2F+42+Network+Student;C+Programmer+%7C+Linux+Enthusiast;Exploring+Cybersecurity;Building+SecScan;Always+learning%2C+always+improving](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=20\&duration=3000\&pause=900\&color=00E5FF\&center=true\&vCenter=true\&width=650\&lines=1337+%2F+42+Network+Student;C+Programmer+%7C+Linux+Enthusiast;Exploring+Cybersecurity;Building+SecScan;Always+learning%2C+always+improving)." />
 
-[![GitHub](https://img.shields.io/badge/GitHub-Amine--Negg-181717?style=for-the-badge&logo=github)](https://github.com/Amine-Negg)
-[![42](https://img.shields.io/badge/1337-Student-black?style=for-the-badge&logo=42)](https://1337.ma/)
-[![Profile Views](https://komarev.com/ghpvc/?username=Amine-Negg&style=for-the-badge&color=00F7FF)](https://github.com/Amine-Negg)
+\<br/>
 
-</div>
+\<a href="[https://github.com/Amine-Negg](https://github.com/Amine-Negg)"> \<img src="[https://komarev.com/ghpvc/?username=Amine-Negg&label=PROFILE+VIEWS&color=00e5ff&style=for-the-badge](https://komarev.com/ghpvc/?username=Amine-Negg\&label=PROFILE+VIEWS\&color=00e5ff\&style=for-the-badge)" /> \</a>
+
+\<a href="[https://github.com/Amine-Negg?tab=followers](https://github.com/Amine-Negg?tab=followers)"> \<img src="[https://img.shields.io/github/followers/Amine-Negg?label=FOLLOWERS&style=for-the-badge&color=7c3aed](https://img.shields.io/github/followers/Amine-Negg?label=FOLLOWERS\&style=for-the-badge\&color=7c3aed)" /> \</a>
+
+\<a href="[https://github.com/Amine-Negg?tab=repositories](https://github.com/Amine-Negg?tab=repositories)"> \<img src="[https://img.shields.io/badge/Repositories-Explore-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/Repositories-Explore-181717?style=for-the-badge\&logo=github)" /> \</a>
+
+\</div>
 
 ---
 
-## 🧑‍💻 About Me
+## `01` — About Me
 
-```c
-#include <stdio.h>
+```yaml
+name: Amine Negg
+education: 1337 Coding School (42 Network)
+role: Student & Developer in Progress
 
-int main(void)
-{
-    char *name = "Amine Negg";
-    char *school = "1337 / 42 Network";
-    char *focus = "Low-level Programming";
-    char *goal = "Cybersecurity Engineer";
+interests:
+  - Low-Level Programming
+  - Algorithms & Data Structures
+  - Linux & Unix Systems
+  - Web Security
+  - Cybersecurity
 
-    printf("Always learning, always building.\n");
+currently:
+  - Improving my C programming skills
+  - Building personal projects
+  - Exploring security concepts
 
-    return (0);
-}
+goal: Cybersecurity Engineer
+mindset: Learn. Build. Break. Understand. Improve.
 ```
 
-- 🎓 Student at **1337 Coding School (42 Network)**.
-- 💻 Currently focused on **C programming and algorithms**.
-- 🐧 Working with **Linux and Unix environments**.
-- 🔐 Interested in **Cybersecurity and Web Security**.
-- 🚀 Building projects and learning through practice.
-- 🎯 Goal: Become a Cybersecurity Engineer.
+I enjoy understanding how things work under the hood, solving problems, and building projects that challenge my skills.
+
+My journey is focused on programming fundamentals, systems, and eventually deeper cybersecurity knowledge.
 
 ---
 
-## ⚡ Tech Stack
+## `02` — Tech Stack
 
-<div align="center">
+\<div align="center">
 
-<img src="https://skillicons.dev/icons?i=c,linux,bash,git,github,vscode,vim,ubuntu&theme=dark" />
+### Languages
 
-</div>
+\<img src="[https://skillicons.dev/icons?i=c,bash&theme=dark](https://skillicons.dev/icons?i=c,bash\&theme=dark)" />
 
----
+### Tools & Environment
 
-## 🚀 Featured Projects
+\<img src="[https://skillicons.dev/icons?i=linux,ubuntu,git,github,vim,vscode&theme=dark](https://skillicons.dev/icons?i=linux,ubuntu,git,github,vim,vscode\&theme=dark)" />
 
-| Project | Description | Language |
-|---|---|---|
-| [libft](https://github.com/Amine-Negg/libft) | Custom C standard library | C |
-| [push_swap](https://github.com/Amine-Negg) | Stack sorting algorithms | C |
-| [ft_printf](https://github.com/Amine-Negg) | Custom printf implementation | C |
-| [get_next_line](https://github.com/Amine-Negg) | Read files line by line | C |
-| SecScan | Website security scanning platform | Next.js |
+\</div>
 
 ---
 
-## 📊 GitHub Statistics
+## `03` — Featured Projects
 
-<div align="center">
+\<div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Amine-Negg&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+\<a href="[https://github.com/Amine-Negg/libft](https://github.com/Amine-Negg/libft)">
+\<img src="[https://github-readme-stats.vercel.app/api/pin/?username=Amine-Negg&repo=libft&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=Amine-Negg\&repo=libft\&theme=tokyonight\&hide_border=true)" />
+\</a>
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Amine-Negg&layout=compact&theme=tokyonight&hide_border=true" />
+\</div>
 
-<br/>
+| Project           | What I'm learning                                   |
+| ----------------- | --------------------------------------------------- |
+| **libft**         | C fundamentals, memory management, standard library |
+| **ft_printf**     | Variadic functions and formatted output             |
+| **get_next_line** | File descriptors and buffered reading               |
+| **push_swap**     | Sorting algorithms and optimization                 |
+| **SecScan**       | Website security and full-stack development         |
 
-<img src="https://streak-stats.demolab.com?user=Amine-Negg&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-## 🐍 Contribution Activity
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Amine-Negg/Amine-Negg/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation" />
-
-</div>
+More projects coming soon.
 
 ---
 
-## 🎯 Current Focus
+## `04` — GitHub Analytics
 
-- Mastering C programming.
-- Understanding data structures and algorithms.
-- Improving problem-solving skills.
-- Learning Linux internals.
-- Exploring web security and cybersecurity.
+\<div align="center">
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Amine-Negg&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Amine-Negg\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Amine-Negg&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Amine-Negg\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+
+\<br/>
+
+\<img width="70%" src="[https://streak-stats.demolab.com?user=Amine-Negg&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Amine-Negg\&theme=tokyonight\&hide_border=true)" />
+
+\</div>
 
 ---
 
-<div align="center">
+## `05` — Contribution Activity
 
-### 💡 "The best way to learn is to build."
+\<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=00F7FF&height=100&section=footer" />
+\<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=Amine-Negg&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=Amine-Negg\&theme=tokyo-night\&hide_border=true\&area=true)" />
 
-</div>
+\</div>
+
+---
+
+## `06` — Contribution Snake
+
+\<div align="center">
+
+\<img src="[https://raw.githubusercontent.com/Amine-Negg/Amine-Negg/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Amine-Negg/Amine-Negg/output/github-contribution-grid-snake-dark.svg)" width="100%" alt="Contribution Snake" />
+
+\</div>
+
+---
+
+## `07` — Current Roadmap
+
+- [x] Start the 42 / 1337 journey
+- [x] Learn C fundamentals
+- [ ] Master data structures and algorithms
+- [ ] Complete push_swap
+- [ ] Deepen Linux and system programming knowledge
+- [ ] Explore networking and web security
+- [ ] Build more cybersecurity projects
+
+---
+
+## `08` — Beyond the Code
+
+```bash
+$ whoami
+Amine Negg
+
+$ cat mindset.txt
+Curiosity over assumptions.
+Understanding over memorization.
+Consistency over motivation.
+
+$ ./keep_learning
+[OK] Never stop improving.
+```
+
+---
+
+\<div align="center">
+
+### Let's Connect & Build Something
+
+\<a href="[https://github.com/Amine-Negg](https://github.com/Amine-Negg)">
+\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+\</a>
+
+\<br/>\<br/>
+
+**"Great things are built one line at a time."**
+
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:00e5ff,100:101b35&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00e5ff,100:101b35\&height=120\&section=footer)" />
+
+\</div>
